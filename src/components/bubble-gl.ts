@@ -36,8 +36,8 @@ void main(){
   vec2 n=d/R; float r=length(n);
   // a soft shadow under the bubble
   vec2 sd=(p-uC-vec2(0.,R*.16))/R; float sh=(1.-smoothstep(.55,1.28,length(sd)))*.20*step(.5,uR)*(1.-uFull);
-  outside=vec4(mix(outside.rgb,vec3(.07,.21,.18),sh)*max(outside.a,0.),max(outside.a,sh));
-  if(uSolid<.5) outside.rgb=vec3(.07,.21,.18)*outside.a;
+  outside=vec4(mix(outside.rgb,vec3(.22,.02,.26),sh)*max(outside.a,0.),max(outside.a,sh));
+  if(uSolid<.5) outside.rgb=vec3(.22,.02,.26)*outside.a;
 
   float aa=1.6/R, inside=1.-smoothstep(1.-aa,1.+aa,r);
   vec4 col=outside;

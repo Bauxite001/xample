@@ -69,7 +69,7 @@ export function Rooms() {
   );
 
   return (
-    <section ref={root} id="rooms" className="pt-28 lg:pt-44" aria-labelledby="rooms-title">
+    <section ref={root} id="rooms" className="pt-28 lg:pt-40" aria-labelledby="rooms-title">
       <div className="wrap text-center">
         <h2 id="rooms-title" className="display h2 mx-auto max-w-[12em]">{rooms.heading}</h2>
         <p className="note mt-4">{rooms.note}</p>
@@ -84,7 +84,7 @@ export function Rooms() {
               </div>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img data-bubble src="/soap/bubble.webp" alt="" width={1000} height={1000} loading="lazy" className="absolute left-0 top-0 max-w-none opacity-0 will-change-transform" />
-              <div className="absolute inset-0 bg-[linear-gradient(to_top,rgb(6_26_21/.72),transparent_46%)]" aria-hidden="true" />
+              <div className="absolute inset-0 bg-[linear-gradient(to_top,rgb(28_4_36/.72),transparent_46%)]" aria-hidden="true" />
               <div className="absolute inset-x-0 bottom-0 flex flex-wrap items-end justify-between gap-x-10 gap-y-2 p-5 lg:p-8">
                 <h3 className="display text-[clamp(3rem,7.5vw,7rem)] !leading-[0.92]">{r.name}</h3>
                 <p className="text-[1.125rem]">{r.text}</p>

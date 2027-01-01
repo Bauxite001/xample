@@ -1,13 +1,14 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ink: #12352d;
-  --color-ink-soft: #4a645d;
-  --color-suds: #edf3f0;
-  --color-foam: #dbe7e2;
-  --color-glove: #f3a9bb;
-  --color-glove-deep: #ec8fa6;
-  --font-display: var(--font-jost), "Futura", "Century Gothic", sans-serif;
+  --color-ink: #430349;
+  --color-ink-soft: #69516f;
+  --color-suds: #f8f4fa;
+  --color-foam: #e7daec;
+  --color-brand: #61016c;
+  --color-sun: #ffcf09;
+  --color-sun-deep: #ffdf57;
+  --font-display: var(--font-montserrat), "Arial Black", Arial, sans-serif;
   --font-body: var(--font-figtree), system-ui, sans-serif;
   --ease-soft: cubic-bezier(0.6, 0, 0.15, 1);
 }
@@ -19,25 +20,25 @@ html.lenis, html.lenis body { height: auto; }
 .lenis.lenis-smooth { scroll-behavior: auto !important; }
 body { font-family: var(--font-body); font-size: 1.0625rem; line-height: 1.5; -webkit-font-smoothing: antialiased; }
 p, li { text-wrap: pretty; }
-::selection { background: var(--color-glove); color: var(--color-ink); }
+::selection { background: var(--color-sun); color: var(--color-ink); }
 :focus-visible { outline: 3px solid var(--color-ink); outline-offset: 3px; border-radius: 4px; }
 .on-photo :focus-visible { outline-color: #fff; }
 
 @layer components {
   .wrap { padding-inline: var(--gutter); }
-  .display { font-family: var(--font-display); font-weight: 420; letter-spacing: -0.035em; line-height: 1.02; }
-  .h2 { font-size: clamp(2.5rem, 5.6vw, 5.5rem); text-wrap: balance; }
+  .display { font-family: var(--font-display); font-weight: 730; letter-spacing: -0.045em; line-height: 1.02; }
+  .h2 { font-size: clamp(2.3rem, 5vw, 4.9rem); text-wrap: balance; }
   .h3 { font-size: clamp(1.4rem, 1.9vw, 1.8rem); letter-spacing: -0.02em; line-height: 1.15; }
   .btn {
     display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: 0.6rem 1.5rem;
-    border-radius: 99rem; background: var(--color-ink); color: #fff; font-weight: 560; cursor: pointer; transition: background-color 0.25s, color 0.25s;
+    border-radius: 99rem; background: var(--color-brand); color: #fff; font-weight: 640; cursor: pointer; transition: background-color 0.25s, color 0.25s;
   }
-  .btn-pink { background: var(--color-glove); color: var(--color-ink); }
+  .btn-sun { background: var(--color-sun); color: var(--color-ink); }
   .note { font-size: 0.875rem; color: var(--color-ink-soft); }
 }
 @media (hover: hover) {
-  .btn:hover { background: #1d5145; }
-  .btn-pink:hover { background: var(--color-glove-deep); }
+  .btn:hover { background: #7c0f89; }
+  .btn-sun:hover { background: var(--color-sun-deep); }
 }
 
 /* header */

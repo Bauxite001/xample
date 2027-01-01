@@ -10,7 +10,7 @@ export function Statement() {
     () => {
       gsap.matchMedia().add(MOTION_OK, () => {
         gsap.from("[data-word]", {
-          color: "#a9bdb6",
+          color: "#cfbdd6",
           duration: 0.3,
           stagger: 0.08,
           ease: "none",
@@ -21,8 +21,8 @@ export function Statement() {
     { scope: root },
   );
   return (
-    <section ref={root} className="wrap py-24 lg:py-40" aria-label="About Sample">
-      <p data-text className="display max-w-[21em] text-[clamp(2.1rem,4.7vw,4.75rem)] !leading-[1.08]">
+    <section ref={root} className="wrap py-24 lg:py-36" aria-label="About CLEANIT">
+      <p data-text className="display max-w-[21em] text-[clamp(1.9rem,4.2vw,4.25rem)] !leading-[1.08]">
         {statement.text.split(" ").map((w, i) => (
           <span key={i} data-word>{w} </span>
         ))}

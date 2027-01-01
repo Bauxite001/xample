@@ -1,0 +1,6 @@
+:HL["/_next/static/chunks/3t97wxx9n3yut.css","style"]
+:HL["/_next/static/media/Figtree-s.p.44xuxjx07qeui.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/Montserrat-s.p.382nuo8joppta.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/Montserrat_Italic-s.p.18wp14eu1v4nj.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"MaMQysVzuKBStWlmgCEmN","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

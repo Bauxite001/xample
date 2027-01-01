@@ -5,9 +5,9 @@ import { hero } from "@/content";
 import { Mark } from "./Mark";
 
 const LINKS = [
-  ["Rooms", "#rooms"],
   ["Services", "#services"],
-  ["The last look", "#last-look"],
+  ["Fumigation", "#fumigation"],
+  ["Everything we do", "#all"],
 ] as const;
 
 export function Header() {
@@ -43,10 +43,10 @@ export function Header() {
 
   const plain = solid || open;
   return (
-    <header className={`site-header fixed inset-x-0 top-0 z-40 focus-within:translate-y-0 ${plain ? "bg-suds text-ink" : "on-photo text-white"} ${hidden && !open ? "-translate-y-full" : ""}`}>
+    <header className={`site-header fixed inset-x-0 top-0 z-40 focus-within:translate-y-0 ${plain ? "bg-suds text-brand" : "on-photo text-white"} ${hidden && !open ? "-translate-y-full" : ""}`}>
       <div className="wrap grid h-20 grid-cols-[1fr_auto_1fr] items-center gap-4">
         <div>
-          <nav aria-label="Main" className="hidden gap-7 lg:flex">
+          <nav aria-label="Main" className="hidden gap-6 xl:gap-8 lg:flex">
             {LINKS.map(([l, h]) => (
               <a key={h} href={h} className="py-2 font-[520] underline-offset-[6px] hover:underline">{l}</a>
             ))}
@@ -55,10 +55,10 @@ export function Header() {
             {open ? "Close" : "Menu"}
           </button>
         </div>
-        <a href="#top" aria-label="Sample, back to top">
-          <Mark className="h-9 w-auto lg:h-10" title="" />
+        <a href="#top" aria-label="CLEANIT, back to top">
+          <Mark house className="h-9 lg:h-11" title="" />
         </a>
-        <a href="#book" className="btn btn-pink justify-self-end !px-4 lg:!px-6">
+        <a href="#book" className="btn btn-sun justify-self-end !px-4 lg:!px-6">
           <span className="sm:hidden">Book</span>
           <span className="hidden sm:inline">{hero.cta}</span>
         </a>
